@@ -45,12 +45,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
 html:not([data-lang="es"]) [lang="es"]{display:none}
+html:not([data-lang="pt"]) [lang="pt"]{display:none}
 html[data-lang="en"] [lang="nl"]{display:none}
 html[data-lang="en"] [lang="es"]{display:none}
+html[data-lang="en"] [lang="pt"]{display:none}
 html[data-lang="nl"] [lang="en"]{display:none}
 html[data-lang="nl"] [lang="es"]{display:none}
+html[data-lang="nl"] [lang="pt"]{display:none}
 html[data-lang="es"] [lang="en"]{display:none}
 html[data-lang="es"] [lang="nl"]{display:none}
+html[data-lang="es"] [lang="pt"]{display:none}
 
 .hero{position:relative;min-height:min(88vh,820px);color:#fff;background:var(--dark) url("https://images.unsplash.com/photo-1657105052497-f996284ffff8?auto=format&fit=crop&w=2000&q=70") center 35%/cover;display:flex;flex-direction:column;--lang-on:#1D3FB8}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(var(--ov),.92) 0%,rgba(var(--ov),.55) 60%,rgba(var(--ov),.3))}
@@ -99,7 +103,7 @@ footer{background:var(--dark);color:var(--dark-ink)}
 </style>
 </head>
 <body>
-<div class="demo-bar"><span lang="en">Example website made by Gabriel for Latin Barbershop Amsterdam. Not the official site yet.</span><span lang="nl">Voorbeeldwebsite gemaakt door Gabriel voor Latin Barbershop Amsterdam. Nog niet de officiële site.</span><span lang="es">Sitio web de ejemplo hecho por Gabriel para Latin Barbershop Amsterdam. Todavía no es el sitio oficial.</span></div>
+<div class="demo-bar"><span lang="en">Example website made by Gabriel for Latin Barbershop Amsterdam. Not the official site yet.</span><span lang="nl">Voorbeeldwebsite gemaakt door Gabriel voor Latin Barbershop Amsterdam. Nog niet de officiële site.</span><span lang="es">Sitio web de ejemplo hecho por Gabriel para Latin Barbershop Amsterdam. Todavía no es el sitio oficial.</span><span lang="pt">Site de exemplo feito pelo Gabriel para Latin Barbershop Amsterdam. Ainda não é o site oficial.</span></div>
 
 <main>
 <section class="hero" style="padding:0" aria-label="Intro"><div class="wrap" style="display:flex;flex-direction:column;min-height:inherit;width:100%">
@@ -108,7 +112,7 @@ footer{background:var(--dark);color:var(--dark-ink)}
     <div class="hola"><span lang="en">Welcome · Welkom · Bienvenidos</span><span lang="nl">Welkom · Welcome · Bienvenidos</span><span lang="es">Bienvenidos · Welcome · Welkom</span></div>
     <h1><span lang="en">Latin flavour, Amsterdam fades.</span><span lang="nl">Latin flavour, Amsterdamse fades.</span><span lang="es">Sabor latino, fades en Ámsterdam.</span></h1>
     <p><span lang="en">A warm, family-run barbershop in Amsterdam West. We speak Dutch, English and Spanish.</span><span lang="nl">Een warme familiebarbershop in Amsterdam-West. We spreken Nederlands, Engels en Spaans.</span><span lang="es">Una barbería familiar y cálida en Ámsterdam Oeste. Hablamos neerlandés, inglés y español.</span></p>
-    <div class="cta"><a class="btn btn-accent" href="https://www.treatwell.nl/salon/latin-barbershop-amsterdam/" target="_blank" rel="noopener"><span lang="en">Book online</span><span lang="nl">Online boeken</span><span lang="es">Reserva online</span></a><a class="btn btn-line" href="https://linktr.ee/Latinbarbershopams" target="_blank" rel="noopener"><span lang="en">Contact us</span><span lang="nl">Contact</span><span lang="es">Contáctanos</span></a></div>
+    <div class="cta"><a class="btn btn-accent" href="https://widget.treatwell.nl/salon/425218/menu/" target="_blank" rel="noopener"><span lang="en">Book online</span><span lang="nl">Online boeken</span><span lang="es">Reserva online</span></a><a class="btn btn-line" href="https://wa.me/31613668548" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>WhatsApp</a><a class="btn btn-line" href="https://www.instagram.com/latin.barbershop_" target="_blank" rel="noopener">Instagram</a></div>
     <div class="stats">
       <div><b>★ 4.9</b><span><span lang="en">600+ reviews on Treatwell</span><span lang="nl">600+ reviews op Treatwell</span><span lang="es">600+ reseñas en Treatwell</span></span></div>
       <div><b>6</b><span><span lang="en">years of experience</span><span lang="nl">jaar ervaring</span><span lang="es">años de experiencia</span></span></div>
@@ -144,10 +148,10 @@ footer{background:var(--dark);color:var(--dark-ink)}
 </div></section>
 </main>
 <footer><div class="wrap"><span>Latin Barbershop Amsterdam, Balboastraat 12HS, 1057 VV Amsterdam</span><span><span lang="en">Example photos via Unsplash</span><span lang="nl">Voorbeeldfoto&#x27;s via Unsplash</span><span lang="es">Fotos de ejemplo de Unsplash</span></span></div></footer>
-<div class="sticky"><a class="btn btn-accent" href="https://www.treatwell.nl/salon/latin-barbershop-amsterdam/" target="_blank" rel="noopener"><span lang="en">Book</span><span lang="nl">Boeken</span><span lang="es">Reservar</span></a><a class="btn btn-line" href="https://linktr.ee/Latinbarbershopams" target="_blank" rel="noopener"><span lang="en">Contact</span><span lang="nl">Contact</span><span lang="es">Contacto</span></a></div>
+<div class="sticky"><a class="btn btn-accent" href="https://widget.treatwell.nl/salon/425218/menu/" target="_blank" rel="noopener"><span lang="en">Book</span><span lang="nl">Boeken</span><span lang="es">Reservar</span></a><a class="btn btn-line" href="https://wa.me/31613668548" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>WhatsApp</a></div>
 <script>
 (function(){
-  var root=document.documentElement, hours=[["11:30", "18:00"], ["11:30", "18:00"], ["11:30", "18:00"], ["12:00", "20:00"], ["12:00", "20:00"], ["11:30", "16:00"], null], T={"en": ["Closed today", "Open now, until ", "Opens today at ", "Closed now"], "nl": ["Vandaag gesloten", "Nu open, tot ", "Vandaag open vanaf ", "Nu gesloten"], "es": ["Hoy cerrado", "Abierto ahora, hasta las ", "Hoy abre a las ", "Cerrado ahora"]};
+  var root=document.documentElement, hours=[["11:30", "18:00"], ["11:30", "18:00"], ["11:30", "18:00"], ["12:00", "20:00"], ["12:00", "20:00"], ["11:30", "16:00"], null], T={"en": ["Closed today", "Open now, until ", "Opens today at ", "Closed now"], "nl": ["Vandaag gesloten", "Nu open, tot ", "Vandaag open vanaf ", "Nu gesloten"], "es": ["Hoy cerrado", "Abierto ahora, hasta las ", "Hoy abre a las ", "Cerrado ahora"], "pt": ["Fechado hoje", "Aberto agora, at\u00e9 ", "Hoje abre \u00e0s ", "Fechado agora"]};
   function live(){
     var d=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Amsterdam'})), i=(d.getDay()+6)%7, L=T[root.getAttribute('data-lang')]||T.en;
     document.querySelectorAll('[data-day]').forEach(function(r){r.classList.toggle('today',+r.dataset.day===i);});
